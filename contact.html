@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Contact • Obsidian Sites Studio</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="contact-body">
+	<header class="site-header">
+		<div class="container header-inner">
+			<a href="index.html" class="brand">
+				<div class="brand-mark">
+					<span class="brand-dot"></span>
+				</div>
+				<div class="brand-text">
+					<span class="brand-name">Obsidian Sites Studio</span>
+					<span class="brand-tagline">Clean. Fast. Unforgettable.</span>
+				</div>
+			</a>
+
+			<nav class="nav">
+				<ul class="nav-links">
+					<li><a href="index.html#hero">Home</a></li>
+					<li><a href="index.html#packages">Packages</a></li>
+					<li><a href="index.html#showcase">Showcase</a></li>
+					<li><a href="index.html#process">Process</a></li>
+					<li><a href="index.html#about">About</a></li>
+					<li><a href="contact.html" class="nav-cta">Contact</a></li>
+				</ul>
+				<button class="nav-toggle" aria-label="Toggle navigation">
+					<span class="nav-toggle-bar"></span>
+					<span class="nav-toggle-bar"></span>
+				</button>
+			</nav>
+		</div>
+	</header>
+
+	<main>
+		<section class="section contact-section">
+			<div class="container contact-grid">
+				<div class="contact-copy">
+					<p class="eyebrow">Start a project</p>
+					<h1>Tell us what you do. We’ll make it look incredible online.</h1>
+					<p>
+						Use the form to request a website, ask about packages, or get an invoice. 
+						Share as much detail as you like—industry, current website, timeline, and any sites you admire.
+					</p>
+					<div class="contact-info-block">
+						<h3>Direct contact</h3>
+						<ul>
+							<li>Email: <a href="mailto:hello@obsidiansites.studio">hello@obsidiansites.studio</a></li>
+							<li>Typical reply time: within 1–2 business days</li>
+						</ul>
+						<p class="contact-note">
+							If you prefer, you can email us directly with the same information you’d put in the form and we’ll reply with next steps and a quote.
+						</p>
+					</div>
+				</div>
+				<div class="contact-form-card">
+					<h2>Project inquiry & invoices</h2>
+					<p class="contact-form-sub">
+						Fill this out to get a tailored response and pricing for your specific project.
+					</p>
+					<form class="contact-form" id="contact-form" method="POST">
+						<input type="hidden" name="access_key" value="00000000-0000-0000-0000-000000000000">
+						<input type="hidden" name="subject" value="New project inquiry from Obsidian Sites Studio contact form">
+						<input type="checkbox" name="botcheck" class="hidden-botcheck" tabindex="-1" autocomplete="off">
+						<div class="form-group">
+							<label for="name">Your name</label>
+							<input type="text" id="name" name="name" required>
+						</div>
+						<div class="form-group">
+							<label for="email">Email address</label>
+							<input type="email" id="email" name="email" required>
+						</div>
+						<div class="form-group">
+							<label for="business">Business name</label>
+							<input type="text" id="business" name="business">
+						</div>
+						<div class="form-group">
+							<label for="website">Current website (if you have one)</label>
+							<input type="url" id="website" name="current_website" placeholder="https://">
+						</div>
+						<div class="form-group">
+							<label for="package">What are you interested in?</label>
+							<select id="package" name="package_interest">
+								<option value="Essentials one-pager">Essentials one-pager</option>
+								<option value="Signature multi-page site">Signature multi-page site</option>
+								<option value="Custom build / unique layout">Custom build / unique layout</option>
+								<option value="Not sure yet, need advice">Not sure yet, need advice</option>
+							</select>
+						</div>
+						<div class="form-group">
+							<label for="details">Project details</label>
+							<textarea id="details" name="project_details" rows="5" placeholder="Tell us about your business, your ideal clients, and what you want this website to do for you."></textarea>
+						</div>
+						<div class="form-group">
+							<label for="timeline">Ideal timeline</label>
+							<input type="text" id="timeline" name="timeline" placeholder="For example: &quot;As soon as possible&quot; or &quot;Within 4–6 weeks&quot;">
+						</div>
+						<div class="form-group">
+							<label for="billing">Invoice / billing notes (optional)</label>
+							<textarea id="billing" name="billing_notes" rows="3" placeholder="Legal name for invoices, preferred currency, or anything else we should know."></textarea>
+						</div>
+						<button type="submit" class="btn btn-primary btn-full">Send inquiry</button>
+						<p class="form-footer-note">
+							Your message will be sent securely and delivered directly to our inbox. We’ll reply with next steps and a quote.
+						</p>
+						<p class="form-status" id="form-status"></p>
+					</form>
+				</div>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<div class="footer-brand">
+				<div class="brand-inline">
+					<div class="brand-mark">
+						<span class="brand-dot"></span>
+					</div>
+					<span class="brand-name">Obsidian Sites Studio</span>
+				</div>
+				<p class="footer-text">
+					Static, modern websites that make small businesses look unreasonably good.
+				</p>
+			</div>
+			<div class="footer-columns">
+				<div class="footer-col">
+					<h4>Navigate</h4>
+					<ul>
+						<li><a href="index.html#hero">Home</a></li>
+						<li><a href="index.html#packages">Packages</a></li>
+						<li><a href="index.html#showcase">Showcase</a></li>
+						<li><a href="index.html#process">Process</a></li>
+						<li><a href="index.html#about">About</a></li>
+					</ul>
+				</div>
+				<div class="footer-col">
+					<h4>Work with us</h4>
+					<ul>
+						<li><a href="contact.html">Project inquiries</a></li>
+						<li><a href="contact.html">Custom quotes</a></li>
+					</ul>
+				</div>
+				<div class="footer-col">
+					<h4>Contact</h4>
+					<ul>
+						<li>Email: <a href="mailto:hello@obsidiansites.studio">hello@obsidiansites.studio</a></li>
+						<li>Location: Available remotely</li>
+					</ul>
+				</div>
+			</div>
+			<div class="footer-bottom">
+				<span>© <span id="year-contact"></span> Obsidian Sites Studio. All rights reserved.</span>
+			</div>
+		</div>
+		<script src="script.js"></script>
+</footer>
+</body>
+</html>
